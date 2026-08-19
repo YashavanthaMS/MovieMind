@@ -1,0 +1,169 @@
+:root {
+    --ink: #10151b;
+    --ink-soft: #19212a;
+    --panel: rgba(23, 31, 40, 0.82);
+    --panel-strong: #202b35;
+    --line: rgba(235, 190, 104, 0.22);
+    --line-soft: rgba(224, 236, 242, 0.12);
+    --paper: #f2eee5;
+    --muted: #aab6bb;
+    --gold: #e7b85e;
+    --gold-bright: #ffd37d;
+    --teal: #61c4bd;
+}
+
+html,
+body,
+#root,
+[data-testid="stMain"],
+[data-testid="stAppViewContainer"],
+[data-testid="stAppViewContainer"] > .main,
+[data-testid="stBottomBlockContainer"] > div {
+    background: var(--ink) !important;
+}
+
+.stApp {
+    background:
+        radial-gradient(circle at 8% 0%, rgba(44, 90, 94, 0.5), transparent 32%),
+        radial-gradient(circle at 100% 12%, rgba(124, 81, 35, 0.35), transparent 30%),
+        linear-gradient(145deg, #0b1015 0%, var(--ink) 52%, #13191e 100%);
+    color: var(--paper);
+}
+
+.block-container {
+    max-width: 1000px;
+    padding-top: 40px;
+    padding-bottom: 100px;
+}
+
+#MainMenu,
+footer {
+    visibility: hidden;
+}
+
+header {
+    background: transparent !important;
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.brand-icon {
+    font-size: 52px;
+    margin-bottom: 5px;
+}
+
+.brand-title {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 0;
+    color: var(--paper);
+    margin: 0;
+}
+
+.brand-title span {
+    color: var(--gold-bright);
+}
+
+.brand-subtitle {
+    margin-top: 8px;
+    font-size: 17px;
+    color: var(--muted);
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(38, 76, 78, 0.52), rgba(108, 73, 31, 0.38));
+    border: 1px solid var(--line);
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.2);
+    margin-bottom: 35px;
+}
+
+.hero-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--paper);
+    margin-bottom: 10px;
+}
+
+.hero-text {
+    max-width: 680px;
+    margin: auto;
+    color: #c6d0d2;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--paper);
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.stButton > button {
+    width: 100%;
+    min-height: 48px;
+    border-radius: 9px;
+    border: 1px solid var(--line-soft);
+    background: rgba(255, 255, 255, 0.055);
+    color: var(--paper);
+    font-size: 14px;
+    transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.stButton > button:hover {
+    border-color: var(--gold);
+    color: #fff8e8;
+    background: rgba(231, 184, 94, 0.14);
+    transform: translateY(-1px);
+}
+
+[data-testid="stChatMessage"] {
+    background: var(--panel);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+}
+
+[data-testid="stChatInput"] {
+    padding-bottom: 20px;
+}
+
+[data-testid="stBottomBlockContainer"] {
+    background: linear-gradient(180deg, rgba(16, 21, 27, 0), var(--ink) 36%) !important;
+}
+
+[data-testid="stChatInput"] textarea {
+    background: var(--panel-strong) !important;
+    color: var(--paper) !important;
+    border-color: var(--line-soft) !important;
+    caret-color: var(--gold-bright);
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: var(--muted) !important;
+    opacity: 1;
+}
+
+.stExpander {
+    border: 1px solid var(--line-soft) !important;
+    border-radius: 9px !important;
+    background: rgba(255, 255, 255, 0.025);
+}
+
+@media (max-width: 700px) {
+    .brand-title {
+        font-size: 36px;
+    }
+
+    .hero-title {
+        font-size: 22px;
+    }
+}

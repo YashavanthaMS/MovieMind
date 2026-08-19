@@ -1,0 +1,80 @@
+{
+  "Inception": {
+    "director": "Christopher Nolan",
+    "year": "2010",
+    "genre": "Science-fiction thriller",
+    "lead_actor": "Leonardo DiCaprio"
+  },
+  "The Dark Knight": {
+    "director": "Christopher Nolan",
+    "year": "2008",
+    "genre": "Superhero crime film",
+    "lead_actor": "Christian Bale"
+  },
+  "Interstellar": {
+    "director": "Christopher Nolan",
+    "year": "2014",
+    "genre": "Science-fiction",
+    "lead_actor": "Matthew McConaughey"
+  },
+  "Titanic": {
+    "director": "James Cameron",
+    "year": "1997",
+    "genre": "Romantic disaster film",
+    "lead_actor": "Leonardo DiCaprio"
+  },
+  "Avatar": {
+    "director": "James Cameron",
+    "year": "2009",
+    "genre": "Science-fiction",
+    "lead_actor": "Sam Worthington"
+  },
+  "The Matrix": {
+    "director": "The Wachowskis",
+    "year": "1999",
+    "genre": "Science-fiction action",
+    "lead_actor": "Keanu Reeves"
+  },
+  "Gladiator": {
+    "director": "Ridley Scott",
+    "year": "2000",
+    "genre": "Historical epic",
+    "lead_actor": "Russell Crowe"
+  },
+  "The Shawshank Redemption": {
+    "director": "Frank Darabont",
+    "year": "1994",
+    "genre": "Drama",
+    "lead_actor": "Tim Robbins"
+  },
+  "Forrest Gump": {
+    "director": "Robert Zemeckis",
+    "year": "1994",
+    "genre": "Comedy-drama",
+    "lead_actor": "Tom Hanks"
+  },
+  "Joker": {
+    "director": "Todd Phillips",
+    "year": "2019",
+    "genre": "Psychological thriller",
+    "lead_actor": "Joaquin Phoenix"
+  },
+  "Parasite": {
+    "director": "Bong Joon Ho",
+    "year": "2019",
+    "genre": "Dark comedy thriller",
+    "lead_actor": "Song Kang-ho"
+  },
+  "Whiplash": {
+    "director": "Damien Chazelle",
+    "year": "2014",
+    "genre": "Drama",
+    "lead_actor": "Miles Teller"
+  },
+  "La La Land": {
+    "director": "Damien Chazelle",
+    "year": "2016",
+    "genre": "Musical romantic comedy-drama",
+    "lead_actor": "Ryan Gosling"
+  }
+}
